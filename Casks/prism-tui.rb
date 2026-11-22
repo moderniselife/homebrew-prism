@@ -1,9 +1,9 @@
 cask "prism-tui" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.6.0"
-  sha256 arm:   "8e83c4f68e5fada6e17e13b184a35d09e3d919636ef8e921efe85bc5ae24cdd2",
-         intel: "ef02987af29badd49b4b5afb386b1c62767d925d3977bbebfa1754f28ac47035"
+  version "1.6.1"
+  sha256 arm:   "3f9921316a9079a593039b0436a0c1f8685826a1b1664872c31d59ab9e9d5889",
+         intel: "74ae73d4b8dc53073092b7b0db0500df04f19c415ca70194851ad1bb35bbfe74"
   url "https://github.com/moderniselife/prism/releases/download/v#{version}/prism-tui-darwin-#{arch}.tar.gz"
 
   name "Prism TUI"
