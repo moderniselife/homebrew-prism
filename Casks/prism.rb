@@ -1,6 +1,6 @@
 cask "prism" do
-  version "1.6.1"
-  sha256 "9d6138380c40e02c9dea3aef38f5fb7f8e08c5cdf2f84c72f00b3f853bbadeac"
+  version "1.6.2"
+  sha256 "5fa51adf6275ceb27bdeeedd8f2dd3c18691c4a73b8fd0b162864787d7f6d214"
 
   url "https://github.com/moderniselife/prism/releases/download/v#{version}/Prism.app.zip"
   name "Prism"
